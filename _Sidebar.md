@@ -1,3 +1,3 @@
 # **Functions**
-[https://github.com/EdwinChingate/Chemostat_control_system/wiki/CheckToAdjust](ChechToAdjust)
+[CheckToAdjust](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CheckToAdjust)
 # **Variables**
