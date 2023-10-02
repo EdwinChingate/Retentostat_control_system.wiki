@@ -9,5 +9,6 @@
 * [Exp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Exp)
 * [RestartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/RestartExp)
 * [SetSetPoint](https://github.com/EdwinChingate/Chemostat_control_system/wiki/SetSetPoint)
+* [StopReactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StopReactor)
 
 # **Variables**
