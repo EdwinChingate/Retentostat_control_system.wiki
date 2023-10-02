@@ -26,3 +26,14 @@
 
 
 # **Variables**
+
+
+
+
+* [port](https://github.com/EdwinChingate/Chemostat_control_system/wiki/port)
+* [reactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/reactor)
+* [ExperimentsParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
+
+## Output
+
+* [BoardConnector](https://github.com/EdwinChingate/Chemostat_control_system/wiki/BoardConnector)
