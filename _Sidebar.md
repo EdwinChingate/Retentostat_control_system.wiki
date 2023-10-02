@@ -1,4 +1,4 @@
-# **Functions**
+# **Functions with flowchart**
 
 * [CheckToAdjust](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CheckToAdjust)
 * [Connect](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Connect)
@@ -9,6 +9,16 @@
 * [Exp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Exp)
 * [RestartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/RestartExp)
 * [SetSetPoint](https://github.com/EdwinChingate/Chemostat_control_system/wiki/SetSetPoint)
+
+# Functions without a flowchart
+
+* [AdjustWeight](https://github.com/EdwinChingate/Chemostat_control_system/wiki/AdjustWeight)
+* [WriteError](https://github.com/EdwinChingate/Chemostat_control_system/wiki/WriteError)
 * [StopReactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StopReactor)
+* [ControlStrategy](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ControlStrategy)
+* [Waiting](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Waiting)
+* [StartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StartExp)
+* [ScaleRead](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ScaleRead)
+
 
 # **Variables**
