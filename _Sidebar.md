@@ -1,3 +1,7 @@
+* [GeneralDescription](https://github.com/EdwinChingate/Chemostat_control_system/wiki/GeneralDescription)
+* [Installing](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Installing)
+* [Using](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Using)
+
 # **Functions with flowchart**
 
 * [CheckToAdjust](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CheckToAdjust)
