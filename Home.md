@@ -1,3 +1,4 @@
-Welcome to the Chemostat_control_system wiki!
+Welcome to the Retentostat control system wiki!
 
-In this page you will learn how to install and use the software available here. A description of the functions will be provided as well
+Here you can find a description on how to install and use this library, as well as a detailed explanation on each function involved. 
+

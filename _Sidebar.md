@@ -8,11 +8,13 @@
 * [Connect](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Connect)
 * [ControlFeed](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ControlFeed)
 * [CopyToDataFolder](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CopyToDataFolder)
+* [CycleStage](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CycleStage)
 * [CyclingParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/CyclingParameters)
 * [Delay](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Delay)
 * [Exp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Exp)
 * [RestartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/RestartExp)
 * [SetSetPoint](https://github.com/EdwinChingate/Chemostat_control_system/wiki/SetSetPoint)
+* [StartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StartExp)
 
 # Functions without a flowchart
 
@@ -21,7 +23,6 @@
 * [StopReactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StopReactor)
 * [ControlStrategy](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ControlStrategy)
 * [Waiting](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Waiting)
-* [StartExp](https://github.com/EdwinChingate/Chemostat_control_system/wiki/StartExp)
 * [ScaleRead](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ScaleRead)
 
 
