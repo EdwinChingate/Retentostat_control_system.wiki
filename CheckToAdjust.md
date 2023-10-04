@@ -10,11 +10,11 @@ This function is used when starting a new experiment, extracting a desired amoun
 ## Input
 
 * [reactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/reactor)
-* [ExperimentsParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
+* [ExperimentParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
 
 ## Output
 
-* [ExperimentsParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
+* [ExperimentParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
 
 ## Internal variables
 

@@ -10,7 +10,7 @@ This function uses the ConnectionManager module from the PyTrinamic library to c
 
 * [port](https://github.com/EdwinChingate/Chemostat_control_system/wiki/port)
 * [reactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/reactor)
-* [ExperimentsParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
+* [ExperimentParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
 
 ## Output
 
