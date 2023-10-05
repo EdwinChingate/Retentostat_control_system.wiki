@@ -1,6 +1,7 @@
 * [GeneralDescription](https://github.com/EdwinChingate/Chemostat_control_system/wiki/GeneralDescription)
 * [Installing](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Installing)
 * [Using](https://github.com/EdwinChingate/Chemostat_control_system/wiki/Using)
+* [Experiment parameters description](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParametersDescription)
 
 # **Functions with flowchart**
 
@@ -33,7 +34,7 @@
 
 * [port](https://github.com/EdwinChingate/Chemostat_control_system/wiki/port)
 * [reactor](https://github.com/EdwinChingate/Chemostat_control_system/wiki/reactor)
-* [ExperimentsParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
+* [ExperimentParameters](https://github.com/EdwinChingate/Chemostat_control_system/wiki/ExperimentParameters)
 
 ## Output
 
